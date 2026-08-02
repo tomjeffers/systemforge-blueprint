@@ -1,5 +1,7 @@
 # SystemForge Communication Principles
 
+Version - 1.0.0
+
 **Question this document answers:**
 
 > **How should every interaction with SystemForge communicate our philosophy?**
